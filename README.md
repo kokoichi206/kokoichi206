@@ -5,7 +5,7 @@
 ## `$ whoami`
 
 Web engineer at ? since 2025/04.  
-Interested in Web Development and Developer Tooling.
+I’m interested in how to divide work between people and AI. My other interests include OS and database internals, security and networking, and data engineering.
 
 - Work Experience ([en](./aboutme/work_experience_en.md) / [ja](./aboutme/work_experience.md))
 - [Resume (ja)](./aboutme/resume.md)

@@ -15,11 +15,10 @@
 
 ## Technical Interests
 
-- Architecture
-- Jetpack Compose (Android)
-- Cross-platform development (like KMM)
-- Go and its related technologies
-  - Microservice architecture
+- What to delegate to AI
+- OS and database internals
+- Security and networking
+- Data engineering
 
 ### Want to Try Someday
 

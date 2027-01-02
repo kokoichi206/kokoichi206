@@ -5,7 +5,7 @@
 ## `$ whoami`
 
 2025/04 から ? でエンジニアをしています。  
-Web 開発と開発者ツールに興味があります。
+AI と人間で仕事をどう分担するかに興味があります。OS や DB の内部実装、セキュリティ・ネットワーク、データエンジニアリングにも関心があります。
 
 - 職務経歴書 ([en](./aboutme/work_experience_en.md) / [ja](./aboutme/work_experience.md))
 - [履歴書](./aboutme/resume.md)
